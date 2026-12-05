@@ -157,6 +157,7 @@
 
 *Newest first — full session details in the [/logs](logs) folder.*
 
+- **Day 23** — step 4: training follows the slope. Gradient descent on a toy valley (why the update subtracts, why steps shrink, what too big a learning rate does). Found the deeper root of the row/column mix-up. Build `04-slope` in progress. [Log](days/day_23.md)
 - **Day 22** — step 3: the loss. Third build, [`builds/03-loss`](builds/03-loss): `softmax()` + `cross_entropy()` from scratch, matching the hand calculation; found 3 bugs from the output alone. Found two root causes behind repeated card misses ("layer" = transformer block; `W[0]` read as a column). AI Talk #2: temperature → RLHF → reward hacking → red-teaming Constitutional AI. [Log](days/day_22.md)
 - **Day 21** — Saturday light day. First "AI Talk": a 12-line bigram language model → why counting can't scale → Othello-GPT world models → why deception is a safety problem. Rust ch. 4.1 ownership (moves, Copy, clone, and why a double free is what ownership prevents). [Log](days/day_21.md)
 - **Day 20** — step 2: a layer is a matrix multiply. Second build, [`builds/02-layer`](builds/02-layer): `column()` + `layer()` on top of my own `dot()`/`relu()`, matching the hand calculation; debugged a return-inside-the-loop bug from the wrong outputs. Rust ch. 3.3–3.5
