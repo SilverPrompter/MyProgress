@@ -157,6 +157,7 @@
 
 *Newest first — full session details in the [/logs](logs) folder.*
 
+- **Day 25** — short late session after a full day of AWS practice questions. Step 5 begins: the chain rule (slopes multiply along a chain, which is why backprop gets every slope in one backward pass). [Log](days/day_25.md)
 - **Day 24** — fourth build, [`builds/04-slope`](builds/04-slope): a numerical derivative and gradient descent from scratch (converges at lr 0.1, diverges at 1.05). First solo `dot()` from a blank file. Rust ch. 4.2: borrowing, one `&mut` at a time, no dangling references. Rebuilt the review system (one concept per card, explicit questions). [Log](days/day_24.md)
 - **Day 23** — step 4: training follows the slope. Gradient descent on a toy valley (why the update subtracts, why steps shrink, what too big a learning rate does). Found the deeper root of the row/column mix-up. Build `04-slope` in progress. [Log](days/day_23.md)
 - **Day 22** — step 3: the loss. Third build, [`builds/03-loss`](builds/03-loss): `softmax()` + `cross_entropy()` from scratch, matching the hand calculation; found 3 bugs from the output alone. Found two root causes behind repeated card misses ("layer" = transformer block; `W[0]` read as a column). AI Talk #2: temperature → RLHF → reward hacking → red-teaming Constitutional AI. [Log](days/day_22.md)
