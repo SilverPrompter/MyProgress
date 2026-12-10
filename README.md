@@ -157,6 +157,7 @@
 
 *Newest first — full session details in the [/logs](logs) folder.*
 
+- **Day 27** — short day: stopped the cards to master loss vs. slope (altitude vs. tilt). Rebuilt with an interactive graph, the look-alikes table (plus cross-entropy), a training-loop diagram and a formula sheet. [Log](days/day_27.md)
 - **Day 26** — step 5: the chain rule (multiply along a path, add across paths), proved numerically with my own `slope()` (whole chain = product of links). Started backprop by hand for one neuron. Dec 9 checkpoint: keep learning the math on the fly. [Log](days/day_26.md)
 - **Day 25** — short late session after a full day of AWS practice questions. Step 5 begins: the chain rule (slopes multiply along a chain, which is why backprop gets every slope in one backward pass). [Log](days/day_25.md)
 - **Day 24** — fourth build, [`builds/04-slope`](builds/04-slope): a numerical derivative and gradient descent from scratch (converges at lr 0.1, diverges at 1.05). First solo `dot()` from a blank file. Rust ch. 4.2: borrowing, one `&mut` at a time, no dangling references. Rebuilt the review system (one concept per card, explicit questions). [Log](days/day_24.md)
