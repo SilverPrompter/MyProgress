@@ -157,6 +157,7 @@
 
 *Newest first — full session details in the [/logs](logs) folder.*
 
+- **Day 28** — finished backprop by hand for one neuron: `chain_slope` gives exactly 8.0 (vs. 7.99999… nudged), and w = −1 shows a dead ReLU (loss 1, slope 0). [Build](builds/05-chain/)
 - **Day 27** — short day: stopped the cards to master loss vs. slope (altitude vs. tilt). Rebuilt with an interactive graph, the look-alikes table (plus cross-entropy), a training-loop diagram and a formula sheet. [Log](days/day_27.md)
 - **Day 26** — step 5: the chain rule (multiply along a path, add across paths), proved numerically with my own `slope()` (whole chain = product of links). Started backprop by hand for one neuron. Dec 9 checkpoint: keep learning the math on the fly. [Log](days/day_26.md)
 - **Day 25** — short late session after a full day of AWS practice questions. Step 5 begins: the chain rule (slopes multiply along a chain, which is why backprop gets every slope in one backward pass). [Log](days/day_25.md)
