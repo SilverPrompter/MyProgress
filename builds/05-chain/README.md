@@ -29,4 +29,4 @@ The three links in `chain_slope`:
 
 **At w = −1 the loss is 1 (still wrong) but the slope is 0:** a *dead ReLU*. The altitude is high, but the ground is flat, so gradient descent can't move. A different input (e.g. −3 → z = +3) or Leaky ReLU would bring the slope back.
 
-Written by me on Day 28, guided line by line (I asked the questions). Bug I caught myself: multiplied by `r` (the activation, a value) instead of `x` (ReLU's slope).
+Written by me on Day 28, guided line by line (I asked the questions). Bug I found after a hint ("one factor isn't a slope"): multiplied by `r` (the activation, a value) instead of `x` (ReLU's slope).
