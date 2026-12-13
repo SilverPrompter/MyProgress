@@ -157,6 +157,7 @@
 
 *Newest first — full session details in the [/logs](logs) folder.*
 
+- **Day 29** — light day (cards) after missing Fri + Sat. Progress inside the misses (layer by hand 2/3, W shape right, &mut rule right). New plan: a cumulative Saturday Week Test, starting Dec 19. [Log](days/day_29.md)
 - **Day 28** — loss vs. slope held (3/3). Finished backprop by hand for one neuron: `chain_slope` gives exactly 8.0 (vs. 7.99999… nudged), and w = −1 shows a dead ReLU (loss 1, slope 0). [Build](builds/05-chain/) · [Log](days/day_28.md). Rust 4.3: slices.
 - **Day 27** — short day: stopped the cards to master loss vs. slope (altitude vs. tilt). Rebuilt with an interactive graph, the look-alikes table (plus cross-entropy), a training-loop diagram and a formula sheet. [Log](days/day_27.md)
 - **Day 26** — step 5: the chain rule (multiply along a path, add across paths), proved numerically with my own `slope()` (whole chain = product of links). Started backprop by hand for one neuron. Dec 9 checkpoint: keep learning the math on the fly. [Log](days/day_26.md)
