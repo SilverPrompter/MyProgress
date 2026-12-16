@@ -157,6 +157,7 @@
 
 *Newest first — full session details in the [/logs](logs) folder.*
 
+- **Day 31** — cards 43% (dot() graduated). Step 6 started: my own `Value` class records how every number was made (magic methods `__add__`/`__mul__`). Rust slices re-taught. Confirmed I learn best one idea at a time. [Log](days/day_31.md)
 - **Day 30** — several long-running card errors fixed (derivative definition, update rule, softmax, shapes). New teaching rules: open questions, clarify before grading, intuition-first what-if conversations. Found that the input does double duty in the slope (×2 input → ×5 slope). [Log](days/day_30.md)
 - **Day 29** — light day (cards) after missing Fri + Sat. Progress inside the misses (layer by hand 2/3, W shape right, &mut rule right). New plan: a cumulative Saturday Week Test, starting Dec 19. [Log](days/day_29.md)
 - **Day 28** — loss vs. slope held (3/3). Finished backprop by hand for one neuron: `chain_slope` gives exactly 8.0 (vs. 7.99999… nudged), and w = −1 shows a dead ReLU (loss 1, slope 0). [Build](builds/05-chain/) · [Log](days/day_28.md). Rust 4.3: slices.
