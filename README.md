@@ -157,6 +157,7 @@
 
 *Newest first — full session details in the [/logs](logs) folder.*
 
+- **Day 33** — cards 45% (three of yesterday's slips fixed). Wrote `backwards_grad()` with the `+` and `*` rules: my autograd engine computed real gradients (2.0, 3.0, 1). Learned grads flow backward, and order matters. [Log](days/day_33.md)
 - **Day 32** — short, low-energy day (no coffee). Cards 30% right + 50% shaky; slices and shadowing held. Worked out every box's grad by hand for `backward()` (`+` passes through, `*` → the other side's value). Sessions now open with a journey map. [Log](days/day_32.md)
 - **Day 31** — cards 43% (dot() graduated). Step 6 started: my own `Value` class records how every number was made (magic methods `__add__`/`__mul__`). Rust slices re-taught. Confirmed I learn best one idea at a time. [Log](days/day_31.md)
 - **Day 30** — several long-running card errors fixed (derivative definition, update rule, softmax, shapes). New teaching rules: open questions, clarify before grading, intuition-first what-if conversations. Found that the input does double duty in the slope (×2 input → ×5 slope). [Log](days/day_30.md)
