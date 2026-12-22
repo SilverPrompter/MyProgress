@@ -157,6 +157,7 @@
 
 *Newest first — full session details in the [/logs](logs) folder.*
 
+- **Day 35** — autograd part 3: `visit()` (recursion, topological sort) + one `backwards()` call fills every grad, gradient-checked with 4 tests. Best card day yet: 55%. Rust moved to my OS project. [Log](days/day_35.md)
 - **Day 34** — first Saturday Week Test: 50% (4/8). Pooling vs. projection finally kept apart; `mean_pool()` written from blank with NumPy. Misses: subtracting negatives in grads, and `mut` on a struct instance. [Log](days/day_34.md)
 - **Day 33** — cards 45% (three of yesterday's slips fixed). Wrote `backwards_grad()` with the `+` and `*` rules: my autograd engine computed real gradients (2.0, 3.0, 1). Learned grads flow backward, and order matters. [Log](days/day_33.md)
 - **Day 32** — short, low-energy day (no coffee). Cards 30% right + 50% shaky; slices and shadowing held. Worked out every box's grad by hand for `backward()` (`+` passes through, `*` → the other side's value). Sessions now open with a journey map. [Log](days/day_32.md)
