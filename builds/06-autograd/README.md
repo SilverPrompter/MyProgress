@@ -50,6 +50,29 @@ Running it: set `z.grad = 1`, call `backwards_grad()` on z, then on the middle `
 
 Bugs fixed on the way: `=` vs `==` in the `if`, a missing `:` on `elif`, `"x"` instead of `"*"` for the op, `*=` instead of `+=`, updating `.data` instead of `.grad`, using a parent's `.grad` instead of its `.data`, and a missing `.data` (which would have tried `Value * 1`).
 
-## Next (part 3)
+## Part 3 (Day 35): one call fills every grad
 
-Visit the boxes in the right order **automatically** (a topological sort), so one `z.backward()` call fills in every grad. Then use it to train a neuron instead of nudging.
+**The problem:** in part 2 I called `backwards_grad()` box by box, choosing the order by looking at the graph. The code can't see the graph. It only has each box's `parents`.
+
+**`visit(box, order)`** walks the graph by recursion (a function that calls itself on a smaller piece):
+- for each parent: `visit(parent, order)`, the same job one level down
+- then add the box itself to `order`
+- the base case is a **leaf**: `parents` is `()`, so the loop runs zero times and the leaf is just added
+
+Adding the box **after** its parents means every box lands after everything it was built from. That list is a **topological sort**. For `L = (w*x + b) * c` it's `[w, x, a, b, s, c, L]`.
+
+**`backwards()`** = make an empty `order`, `visit(self, order)`, set `self.grad = 1`, then call `backwards_grad()` on every box in `reversed(order)`. Reversed, every box runs **before** its parents, so it always has its own grad before it hands grads down. That fixes the all-zeros bug by design.
+
+| Box | Grad from `L.backwards()` |
+|---|---|
+| s, c | 2, 7 |
+| a, b | 2, 2 |
+| w, x | 4, 6 |
+
+**Tests (`test_autograd.py`, 4 passing):** build order, the hand-rule grads, a **gradient check** against the nudge method (all leaves agree to 4 decimals), and an edge case (a lone leaf gets grad 1).
+
+Bugs fixed on the way: `order = ()` inside the function (wiped the caller's list, and tuples can't `.append`), `box.parents[x]` (the loop already hands you the parent, not a position), a 5-space indent, appending `p` (the leftover last parent) instead of `box`, a recursive call missing `order`, and forgetting the line that fills `order`, so the loop ran zero times.
+
+## Next (part 4)
+
+A box used **twice** (like `y = a + a`) gets added to `order` twice, so its grads get handed down twice. Fix: remember which boxes were already visited. Then use `backwards()` to train a neuron instead of nudging.
