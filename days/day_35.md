@@ -32,8 +32,11 @@ def visit(box,order):
     for p in box.parents:
         visit(p,order)
     order.append(box)
+```
 
-    def backwards(self):          # inside Value
+```python
+    # inside the Value class
+    def backwards(self):
         order = []
         visit(self,order)
         self.grad = 1
