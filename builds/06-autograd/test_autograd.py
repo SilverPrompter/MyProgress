@@ -39,3 +39,21 @@ def test_edge_lone_leaf():
     leaf = Value(5.0)
     leaf.backwards()
     assert leaf.grad == 1
+
+def test_box_used_twice():
+    # y = a + a with a = w * x: worked by hand with the nudge method (w 4, x 6)
+    w, x = Value(3.0), Value(2.0)
+    a = w * x
+    y = a + a
+    order = []
+    visit(y, order)
+    assert order == [w, x, a, y]
+    y.backwards()
+    assert (a.grad, w.grad, x.grad) == (2, 4.0, 6.0)
+
+def test_box_times_itself():
+    # y = a * a: slope is 2a
+    a = Value(3.0)
+    y = a * a
+    y.backwards()
+    assert a.grad == 6.0

@@ -73,6 +73,22 @@ Adding the box **after** its parents means every box lands after everything it w
 
 Bugs fixed on the way: `order = ()` inside the function (wiped the caller's list, and tuples can't `.append`), `box.parents[x]` (the loop already hands you the parent, not a position), a 5-space indent, appending `p` (the leftover last parent) instead of `box`, a recursive call missing `order`, and forgetting the line that fills `order`, so the loop ran zero times.
 
-## Next (part 4)
+## Part 4 (Day 36): a box used twice
 
-A box used **twice** (like `y = a + a`) gets added to `order` twice, so its grads get handed down twice. Fix: remember which boxes were already visited. Then use `backwards()` to train a neuron instead of nudging.
+**The bug:** with `a = w * x` and `y = a + a` (w = 3, x = 2), nudging by hand gives w.grad = **4**, but my engine said **8**. No error, just a wrong number.
+
+**Why:** `y` has `a` as a parent twice, so `visit` added `a` to the list twice: `[w, x, a, w, x, a, y]`. `a` ran `backwards_grad()` twice and handed its full grad to w and x twice.
+
+**The fix:** `visit` only does its work `if box not in order`. Now the list is `[w, x, a, y]`, and every box runs exactly once.
+
+| Box | Before | After | By hand |
+|---|---|---|---|
+| a | 2 | 2 | 2 |
+| w | 8 | **4** | 4 |
+| x | 12 | **6** | 6 |
+
+**Tests:** 6 passing, including this case and `a * a`.
+
+## Next (part 5)
+
+Use `backwards()` to train a neuron instead of nudging.

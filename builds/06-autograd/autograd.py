@@ -28,9 +28,10 @@ class Value:
 
 
 def visit(box,order):
-    for p in box.parents:
-        visit(p,order)
-    order.append(box)
+    if box not in order:
+        for p in box.parents:
+            visit(p,order)
+        order.append(box)
 
 w = Value(3.0)
 x = Value(2.0)
