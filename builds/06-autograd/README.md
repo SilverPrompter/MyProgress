@@ -89,6 +89,32 @@ Bugs fixed on the way: `order = ()` inside the function (wiped the caller's list
 
 **Tests:** 6 passing, including this case and `a * a`.
 
-## Next (part 5)
+## Part 5 (Day 38): training a neuron
 
-Use `backwards()` to train a neuron instead of nudging.
+`train.py` trains one neuron with the engine: x = 2, target = 10, starting at w = 3, b = 1.
+
+| Step | Code |
+|---|---|
+| Zero the gradients | `w.grad = 0`, `b.grad = 0` |
+| Predict | `pred = w * x + b` |
+| Loss (squared error) | `err = pred + Value(-10)`, `loss = err * err` |
+| Backward | `loss.backwards()` |
+| Update | `w.data = w.data - lr * w.grad`, same for `b` |
+
+I worked out the first step by hand before coding it: loss 9, ∂L/∂w = −12, ∂L/∂b = −6. The engine gave the same numbers.
+
+**The bug:** the loss fell to 0.18, climbed back to 9, and kept swinging. The engine adds to `.grad` with `+=`, so each pass piled onto the last one. Resetting the gradients at the top of the loop fixed it (PyTorch's `optimizer.zero_grad()`).
+
+**Learning rate:**
+
+| lr | Loss | Result |
+|---|---|---|
+| 0.01 | 9 → 7.29 → 5.90 … 0.16 after 20 steps | converges slowly |
+| 0.1 | 9 → 0 | lands in one step (a lucky fit for x = 2) |
+| 0.3 | 9 → 36 → 144 … | diverges |
+
+**Tests (`test_train.py`):** gradients match the hand calculation, a gradient check, zero error gives zero gradient, and the loss falls on every step.
+
+## Next (part 6)
+
+Add subtraction and power to `Value`, each with a test.

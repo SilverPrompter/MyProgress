@@ -157,6 +157,9 @@
 
 *Newest first — full session details in the [/logs](logs) folder.*
 
+**Hours studied:** see the [hours log](HOURS.md), tracked from Day 38.
+
+- **Day 38** — autograd part 5: **my engine trained its first neuron**, loss 9 → 0.16. Worked the first step by hand, then fixed gradients piling up between passes. [Log](days/day_38.md)
 - **Day 37** — short day: four cards (logs, reused boxes, length checks, activations). [Log](days/day_37.md)
 - **Day 36** — autograd part 4: found my engine doubling grads when a box is reused (8 instead of 4), fixed it, 6 tests pass. Logs as "how many steps and a bit." LeetCode 387. [Log](days/day_36.md)
 - **Day 35** — autograd part 3: `visit()` (recursion, topological sort) + one `backwards()` call fills every grad, gradient-checked with 4 tests. Best card day yet: 55%. Rust moved to my OS project. [Log](days/day_35.md)
