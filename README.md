@@ -157,7 +157,7 @@
 
 *Newest first — full session details in the [/logs](logs) folder.*
 
-**Hours studied:** see the [hours log](HOURS.md), tracked from Day 38.
+**Hours studied:** see the [hours log](HOURS.md). Logged from Day 38, estimated for Days 14–37.
 
 - **Day 38** — autograd part 5: **my engine trained its first neuron**, loss 9 → 0.16. Worked the first step by hand, then fixed gradients piling up between passes. [Log](days/day_38.md)
 - **Day 37** — short day: four cards (logs, reused boxes, length checks, activations). [Log](days/day_37.md)

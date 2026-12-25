@@ -1,12 +1,23 @@
 # Hours Log
 
-Time spent on each study session, newest first. Tracking started on Day 38, so earlier days aren't included.
+Time spent on each study session, newest first.
+
+| Period | Hours | How I know |
+|---|---|---|
+| Day 38 onward | **4** | Logged per session |
+| Days 14–37 (Oct 27 – Dec 23, 2026) | **about 40–72** | Estimated |
+
+## Logged sessions (from Day 38)
 
 - **Study hours** leave out planned breaks and are rounded to the nearest half hour.
 - **Rust** happens in a separate project, so those hours are my own estimate.
 
-**Total since Day 38: 4 hours**
-
 | Day | Date | Study hours | Rust hours | Worked on |
 |---|---|---|---|---|
 | 38 | Thu, Dec 24, 2026 | 4 | — | Cards, training my first neuron, one Python rep |
+
+## How the estimate works (Days 14–37)
+
+I didn't time these sessions. A full session usually ran 2.5 to 4.5 hours, and 16 of the 24 were full: 16 × 2.5 = 40, and 16 × 4.5 = 72.
+
+The other 8 were short or light days (15, 21, 25, 27, 29, 32, 34, 37). They aren't counted, and neither are the days I missed. Days 1–13 aren't estimated.
