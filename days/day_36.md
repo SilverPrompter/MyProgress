@@ -1,6 +1,6 @@
 # Day 36 — My engine said 8. The answer was 4.
 
-*December 22, 2026 (Tuesday) · Cafe · Slept ok, coffee · Cards 42% (5/12, none fully wrong) · Autograd part 4 fixed and tested · First LeetCode drill of the new schedule*
+*December 22, 2026 (Tuesday) · Cards 42% (5/12, none fully wrong) · Autograd part 4 fixed and tested · First LeetCode drill of the new schedule*
 
 ---
 

@@ -1,6 +1,6 @@
 # Day 32
 
-*December 16, 2026 · Café, slept fine, no coffee, low motivation · Cards 30% right + 50% shaky · Short day: grad rules for `backward()` worked out by hand · New: a journey map at the start of every session*
+*December 16, 2026 · Cards 30% right + 50% shaky · Short day: grad rules for `backward()` worked out by hand · New: a journey map at the start of every session*
 
 ---
 
@@ -23,7 +23,7 @@ Sessions now open with a color-coded map of the build: done (teal), today (amber
 - **The slope is fuzzing:** tweak one parameter, watch how much the response changes. The slope is how much the loss changes when you nudge one weight.
 - **Mean pooling turns a sentence into one fingerprint** so sentences of different lengths can be compared in search (RAG).
 
-**Card changes I asked for:** test the concept, not my memory of past sessions; on tired days, show even the "obvious" pieces.
+**Card changes I asked for:** test the concept, not my memory of past sessions; on short days, show even the "obvious" pieces.
 
 ---
 

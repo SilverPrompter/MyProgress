@@ -1,6 +1,6 @@
 # Day 31
 
-*December 15, 2026 · Café, caffeinated, my best setup · Cards 43% (from 7% on Saturday) · `dot()` finally graduated · Step 6 started: my own `Value` class · Slices re-taught*
+*December 15, 2026 · Cards 43% (from 7% on Saturday) · `dot()` finally graduated · Step 6 started: my own `Value` class · Slices re-taught*
 
 ---
 

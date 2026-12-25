@@ -1,6 +1,6 @@
 # Day 38 — My engine trained its first neuron
 
-*December 24, 2026 (Thursday) · Slept well, coffee · About 4.5 hours, including a 20-minute break · Cards: 0 right, 7 shaky, 1 ungraded (stricter grading from today)*
+*December 24, 2026 (Thursday) · About 4.5 hours, including a 20-minute break · Cards: 0 right, 7 shaky, 1 ungraded (stricter grading from today)*
 
 ---
 

@@ -8,7 +8,7 @@
 
 Most of the day went to AWS Machine Learning Engineer practice questions.
 
-## Review: 4 cards (stopped early, tired)
+## Review: 4 cards (stopped early)
 
 - **Derivative = sensitivity:** how much the loss changes when you nudge a weight. Not the step itself.
 - **Why the update subtracts:** the slope points uphill, so subtracting walks downhill from either side.

@@ -1,6 +1,6 @@
 # Day 35 — One call fills every grad
 
-*December 21, 2026 (Monday) · Cafe · Slept well, coffee · Cards 55% (6/11), my best card day yet · Autograd part 3 built and tested*
+*December 21, 2026 (Monday) · Cards 55% (6/11), my best card day yet · Autograd part 3 built and tested*
 
 ---
 

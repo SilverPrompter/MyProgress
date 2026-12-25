@@ -1,6 +1,6 @@
 # Day 33
 
-*December 17, 2026 · Slept, coffee, feeling fine · Cards 45% (up from 30%) · Three of yesterday's slips fixed · `backwards_grad()` written: real gradients, 2.0 / 3.0 / 1*
+*December 17, 2026 · Cards 45% (up from 30%) · Three of yesterday's slips fixed · `backwards_grad()` written: real gradients, 2.0 / 3.0 / 1*
 
 ---
 

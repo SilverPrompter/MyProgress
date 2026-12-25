@@ -1,6 +1,6 @@
 # Day 37 — Short day: four cards
 
-*December 23, 2026 (Wednesday) · Cafe · Slept okay, coffee · Stopped after four cards to take a break day*
+*December 23, 2026 (Wednesday)*
 
 ## Cards (1 right, 3 shaky, 0 wrong)
 
