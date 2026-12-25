@@ -6,6 +6,7 @@ Time spent on each study session, newest first.
 |---|---|---|
 | Day 38 onward | **4** | Logged per session |
 | Days 14–37 (Oct 27 – Dec 23, 2026) | **about 40–72** | Estimated |
+| AWS Machine Learning Engineer – Associate prep | **about 28** | Estimated: 24-hour course + 2 practice tests at about 2 hours each |
 
 ## Logged sessions (from Day 38)
 
@@ -20,4 +21,4 @@ Time spent on each study session, newest first.
 
 I didn't time these sessions. A full session usually ran 2.5 to 4.5 hours, and 16 of the 24 were full: 16 × 2.5 = 40, and 16 × 4.5 = 72.
 
-The other 8 were short or light days (15, 21, 25, 27, 29, 32, 34, 37). They aren't counted, and neither are the days I missed. Days 1–13 aren't estimated.
+The other 8 were short or light days (15, 21, 25, 27, 29, 32, 34, 37). They aren't counted, and neither are the days I missed. Days 1–13 aren't estimated. AWS prep happened on my own time, so it's listed separately.
