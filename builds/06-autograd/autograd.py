@@ -11,6 +11,14 @@ class Value:
     def __add__(self, other):
         return Value(self.data + other.data,(self,other),'+')
 
+    def __sub__(self, other):
+        return self + other * Value(-1)
+
+    def __pow__(self,n):
+        out = Value(self.data ** n, (self,), '**')
+        out.n = n
+        return out
+
     def backwards_grad(self):
         if self.op =="+":
             for p in self.parents:
@@ -18,6 +26,8 @@ class Value:
         elif self.op =="*":
             self.parents[0].grad += self.parents[1].data * self.grad
             self.parents[1].grad += self.parents[0].data * self.grad
+        elif self.op =="**":
+            self.parents[0].grad += self.n * self.parents[0].data ** (self.n - 1) * self.grad
 
     def backwards(self):
         order = []
@@ -32,15 +42,3 @@ def visit(box,order):
         for p in box.parents:
             visit(p,order)
         order.append(box)
-
-w = Value(3.0)
-x = Value(2.0)
-b = Value(1.0)
-z = w * x + b
-print(z.data)
-print(z.op)
-z.backwards()
-print(w.grad)
-print(x.grad)
-print(b.grad)
-print(z.parents[0].grad)

@@ -9,8 +9,8 @@ for step in range(20):
     w.grad = 0
     b.grad = 0
     pred = w * x + b
-    err = pred + Value(-10)
-    loss = err * err
+    err = pred - Value(10)
+    loss = err ** 2
     loss.backwards()
     w.data = w.data - lr * w.grad
     b.data = b.data - lr * b.grad

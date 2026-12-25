@@ -115,6 +115,19 @@ I worked out the first step by hand before coding it: loss 9, ∂L/∂w = −12,
 
 **Tests (`test_train.py`):** gradients match the hand calculation, a gradient check, zero error gives zero gradient, and the loss falls on every step.
 
-## Next (part 6)
+## Part 6 (Day 39): subtraction and power
 
-Add subtraction and power to `Value`, each with a test.
+| Operation | How it's built | Gradient |
+|---|---|---|
+| `a - b` | From operations that already exist: `self + other * Value(-1)` | No new rule needed: 1 for a, −1 for b |
+| `a ** n` | A new node that remembers n | The power rule: n · aⁿ⁻¹ × the node's gradient |
+
+**The rule I learned:** combine **nodes** when the operations already exist, so the graph records everything. Use **`.data`** only when creating a new operation. My first `__sub__` used `.data` and an op of `'-'` with no gradient rule. The value was right, but every gradient was 0.
+
+**Refactor check:** `train.py` now uses `err = pred - Value(10)` and `loss = err ** 2`. The output is identical to the old version.
+
+**Tests (`test_sub_pow.py`):** hand-calculated values, a node minus itself, a gradient check with the power in the middle of a chain, and `a ** 2` against `a * a`.
+
+## Next (part 7)
+
+Change one line of the training loop at a time, predict the effect, and run it. Then train on more than one example.

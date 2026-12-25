@@ -2,6 +2,7 @@
 
 Every session, newest first. Back to the [main page](../README.md) · [Hours log](../HOURS.md)
 
+- **Day 39** — autograd part 6: added **subtraction and the power rule**, and the training output stayed identical. Debugged a loop that stepped uphill. Exponents and logs. [Log](day_39.md)
 - **Day 38** — autograd part 5: **my engine trained its first neuron**, loss 9 → 0.16. Worked the first step by hand, then fixed gradients piling up between passes. [Log](day_38.md)
 - **Day 37** — short day: four cards (logs, reused boxes, length checks, activations). [Log](day_37.md)
 - **Day 36** — autograd part 4: found my engine doubling grads when a box is reused (8 instead of 4), fixed it, 6 tests pass. Logs as "how many steps and a bit." LeetCode 387. [Log](day_36.md)
