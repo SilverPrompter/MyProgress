@@ -37,7 +37,7 @@ flowchart TB
 
 | When | What I'm building |
 |---|---|
-| **Now** | Autograd engine: study what each part of the training loop does, then train on more than one example |
+| **Now** | Autograd engine: train on more than one example |
 | **Jan–Feb 2027** | Adam and ResNet, then a tokenizer and a small GPT trained with it |
 | **Mar–Apr** | A small scaling-law study on my own models, with a write-up |
 | **May–Jun** | A public evaluation and red-teaming toolkit, which is where my security background fits |
@@ -73,11 +73,11 @@ I write the build code myself. Claude is my tutor: it quizzes me, reviews my cod
 
 ## Latest sessions
 
+- **Day 41:** changed one line of my training loop at a time and predicted each result. [Log](days/day_41.md)
 - **Day 40:** second weekly test, 4.5 out of 8. [Log](days/day_40.md)
 - **Day 39:** added subtraction and the power rule to my autograd engine. [Log](days/day_39.md)
 - **Day 38:** my autograd engine trained its first neuron, taking the loss from 9 to 0.16. [Log](days/day_38.md)
 - **Day 37:** short day, with cards on logs, reused nodes and activations. [Log](days/day_37.md)
-- **Day 36:** found and fixed a bug that doubled gradients when a node was reused. [Log](days/day_36.md)
 
 **[All sessions](days/README.md)** · **[Hours log](HOURS.md)** · **[LeetCode log](drills/leetcode/README.md)** · **[Why I started](INTRO.md)**
 

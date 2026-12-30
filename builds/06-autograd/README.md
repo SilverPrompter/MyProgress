@@ -128,6 +128,19 @@ I worked out the first step by hand before coding it: loss 9, ∂L/∂w = −12,
 
 **Tests (`test_sub_pow.py`):** hand-calculated values, a node minus itself, a gradient check with the power in the middle of a chain, and `a ** 2` against `a * a`.
 
-## Next (part 7)
+## Part 7 (Day 41): the "change one thing" lab
 
-Change one line of the training loop at a time, predict the effect, and run it. Then train on more than one example.
+I changed one thing at a time in `train.py`, predicted the result, then ran it. The baseline goes from a loss of 9 to 0.164 in 20 steps.
+
+| Change | Loss after 20 steps | Why |
+|---|---|---|
+| Delete `loss.backwards()` | 9 (never moves) | The gradients stay 0, so the updates subtract 0 |
+| Delete the update line for w | 4.18 | b can still learn, but w had the bigger gradient |
+| Set the input x to 0 | 81 → 37.6 | w's gradient is x times the rest, so it's 0. Only b learns |
+| Start w at 6 instead of 3 | 0.164 | The prediction starts too high, so the gradient is positive and w goes down |
+
+**What I learned:** a parameter changes only if it has an update line and a gradient that isn't 0.
+
+## Next (part 8)
+
+Train on more than one example.

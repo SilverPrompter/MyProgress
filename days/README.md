@@ -2,6 +2,7 @@
 
 Every session, newest first. Back to the [main page](../README.md) · [Hours log](../HOURS.md)
 
+- **Day 41** — autograd part 7: changed one line of the training loop at a time and predicted the result. A parameter only moves if it has an update line and a gradient that isn't 0. [Log](day_41.md)
 - **Day 40** — second Week Test: 4.5 / 8. Fully right on the weight update and coding from a blank file. [Log](day_40.md)
 - **Day 39** — autograd part 6: added **subtraction and the power rule**, and the training output stayed identical. Debugged a loop that stepped uphill. Exponents and logs. [Log](day_39.md)
 - **Day 38** — autograd part 5: **my engine trained its first neuron**, loss 9 → 0.16. Worked the first step by hand, then fixed gradients piling up between passes. [Log](day_38.md)
