@@ -4,7 +4,7 @@ Time spent on each study session, newest first.
 
 | Period | Hours | How I know |
 |---|---|---|
-| Day 38 onward | **13** study + **2** Rust | Logged per session |
+| Day 38 onward | **13** study + **4.5** Rust | Logged per session |
 | Days 14–37 (Oct 27 – Dec 23, 2026) | **about 40–72** | Estimated |
 | AWS Machine Learning Engineer – Associate prep | **about 28** | Estimated: 24-hour course + 2 practice tests at about 2 hours each |
 
@@ -15,7 +15,7 @@ Time spent on each study session, newest first.
 
 | Day | Date | Study hours | Rust hours | Worked on |
 |---|---|---|---|---|
-| 42 | Thu–Fri, Dec 31, 2026 – Jan 1, 2027 | 4 (estimated) | — | Cards, training on three examples, one Python rep |
+| 42 | Thu–Fri, Dec 31, 2026 – Jan 1, 2027 | 4 (estimated) | 2.5 | Cards, training on three examples, one Python rep |
 | 41 | Tue, Dec 29, 2026 | 1.5 (estimated) | — | Cards, training-loop lab |
 | 40 | Sat, Dec 26, 2026 | 0.5 | — | Second Week Test |
 | 39 | Fri, Dec 25, 2026 | 3 | — | Cards, subtraction and power for my autograd engine, exponents and logs, debugging |

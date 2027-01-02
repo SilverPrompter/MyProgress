@@ -31,6 +31,12 @@ Find the position of the first IP address that appears only once. I finished it 
 - **Right:** rows and columns of a weight matrix (shaky the last two times)
 - **Shaky:** what each training step does, the power rule, why ln(x) is negative below 1, what changes when the target changes, which way w moves
 
+## Rust
+
+- **`::` and `.`:** `::` reaches into a type or module (`String::from`), and `.` works on a value I already have (`name.len()`).
+- **`Option` and `Result`:** `Option` says a value is there or it isn't. `Result` also carries the error, so it says why something failed.
+- **`impl` and `trait`:** `impl` holds the working code for a type's methods. A `trait` lists what a type must be able to do.
+
 ## Fuzzy
 
 Predicting what will happen when I change something, and going from a position to an item to its count.
