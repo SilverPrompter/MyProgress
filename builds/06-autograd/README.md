@@ -141,6 +141,26 @@ I changed one thing at a time in `train.py`, predicted the result, then ran it. 
 
 **What I learned:** a parameter changes only if it has an update line and a gradient that isn't 0.
 
-## Next (part 8)
+## Part 8 (Day 42): training on more than one example
 
-Train on more than one example.
+With one example, the loss reaches 0 and the neuron still doesn't know the pattern. At x = 2 it only needs 2w + b = 10, and many pairs of w and b do that. `train_many.py` uses the same w and b for three examples (1 → 8, 2 → 10, 3 → 12) and lowers one combined loss.
+
+| Trained on | w | b | Prediction for x = 10 (real answer 26) |
+|---|---|---|---|
+| 1 example | 4.2 | 1.6 | 43.6 |
+| 3 examples | 2.001 | 5.997 | 26.0 |
+
+**Sum or average?** With a learning rate of 0.1:
+
+| Combined loss | Step 0 | Step 1 | Step 2 | Step 3 |
+|---|---|---|---|---|
+| Sum | 29 | 116 | 596 | 3,198 |
+| Average | 9.67 | 2.92 | 2.70 | 2.58 |
+
+Each example adds its own contribution to `w.grad`, so the sum's gradient grows with the amount of data and w overshoots. Dividing by the number of examples keeps the gradient about the same size. Squared errors, averaged, are the **mean squared error**.
+
+**Tests (`test_train_many.py`):** the hand-calculated values (29, −32), a gradient check, the same data repeated 10 times gives the same gradient, and the trained neuron predicts an input it never saw.
+
+## Next (part 9)
+
+A neuron with more than one input.
